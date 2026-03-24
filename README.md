@@ -2,6 +2,24 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+Instalación
+
+npm install
+
+Ejecutar aplicación
+
+npm run dev
+
+Abrir http://localhost:3000
+
+Ejecutar pruebas
+
+npm run test
+
+Ver coverage
+
+npm run test:coverage
+
 First, run the development server:
 
 ```bash
